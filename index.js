@@ -1,0 +1,2 @@
+console.log('Hey DevOps')
+console.log("I'm learning CI/CD using GitHub Actions")
